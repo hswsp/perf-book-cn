@@ -64,13 +64,10 @@ $ perf stat -e cpu/event=0xc4,umask=0x0,name=BR_INST_RETIRED.ALL_BRANCHES/ -- ./
 
 如果事件比计数器多，分析工具使用时间多路复用为每个事件提供访问监视硬件的机会。图[@fig:Multiplexing1](#Multiplexing1)。
 
-<div id="Multiplexing">
-
-![](https://raw.githubusercontent.com/dendibakh/perf-book/main/img/perf-analysis/Multiplexing1.png)<div id="Multiplexing1"></div>
-![](https://raw.githubusercontent.com/dendibakh/perf-book/main/img/perf-analysis/Multiplexing2.png)<div id="Multiplexing2"></div>
+![8个性能事件之间的多路复用示例（1）](https://raw.githubusercontent.com/dendibakh/perf-book/main/img/perf-analysis/Multiplexing1.png)<div id="Multiplexing1"></div>
+![8个性能事件之间的多路复用示例（2）](https://raw.githubusercontent.com/dendibakh/perf-book/main/img/perf-analysis/Multiplexing2.png)<div id="Multiplexing2"></div>
 
 8个性能事件之间的多路复用示例，只有4个PMC可用。
-</div>
 
 通过多路复用，事件并不是一直被测量的，而只在一段时间内被测量。在运行结束时，性能分析工具需要根据总启用时间对原始计数进行缩放：
 $$
