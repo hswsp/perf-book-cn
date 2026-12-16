@@ -5,3 +5,5 @@ _book
 *.swp
 *.swo
 references.bib
+.pnpm-store/
+

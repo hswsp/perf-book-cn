@@ -1,0 +1,16 @@
+{
+  "name": "perf-book-cn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "现代CPU上的性能分析与优化（中文版）",
+  "packageManager": "pnpm@10.34.5",
+  "scripts": {
+    "build": "honkit build",
+    "serve": "honkit serve"
+  },
+  "devDependencies": {
+    "gitbook-plugin-flexible-alerts": "1.0.4",
+    "gitbook-plugin-katex": "1.1.4",
+    "honkit": "8.1.0"
+  }
+}
