@@ -5,7 +5,7 @@
   "description": "现代CPU上的性能分析与优化（中文版）",
   "packageManager": "pnpm@10.34.5",
   "scripts": {
-    "build": "honkit build && mkdir -p _book/assets && cp -r assets/imgs _book/assets/",
+    "build": "honkit build && node scripts/fix-sec-refs.js && mkdir -p _book/assets && cp -r assets/imgs _book/assets/",
     "serve": "honkit serve"
   },
   "devDependencies": {
